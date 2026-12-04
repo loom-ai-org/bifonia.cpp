@@ -1,3 +1,5 @@
+> **This functionality is now native to o2i loom exports. This repository is no longer needed or maintained.**
+
 # bifonia.cpp
 
 A C++17 port of [bifonia](https://github.com/TigreGotico/bifonia), which
